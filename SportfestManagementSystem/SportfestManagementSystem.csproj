@@ -89,6 +89,25 @@
     <Reference Include="Microsoft.IdentityModel.Tokens, Version=8.16.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
       <HintPath>..\packages\Microsoft.IdentityModel.Tokens.8.16.0\lib\net472\Microsoft.IdentityModel.Tokens.dll</HintPath>
     </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.DataVisualization, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.DataVisualization.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Design, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.Design.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.ProcessingObjectModel, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.ProcessingObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=15.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ReportingServices.ReportViewerControl.Winforms.150.1652.0\lib\net40\Microsoft.ReportViewer.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.SqlServer.Types.14.0.314.76\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
     <Reference Include="System" />
     <Reference Include="System.Buffers, Version=4.0.5.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
       <HintPath>..\packages\System.Buffers.4.6.1\lib\net462\System.Buffers.dll</HintPath>
@@ -163,17 +182,125 @@
     <Compile Include="frmAdminPanel.Designer.cs">
       <DependentUpon>frmAdminPanel.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmParticipants.cs">
+    <Compile Include="frmAwardMedals.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmParticipants.Designer.cs">
-      <DependentUpon>frmParticipants.cs</DependentUpon>
+    <Compile Include="frmAwardMedals.Designer.cs">
+      <DependentUpon>frmAwardMedals.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGManageArchive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGManageArchive.Designer.cs">
+      <DependentUpon>frmGManageArchive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGameStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGameStatus.Designer.cs">
+      <DependentUpon>frmGameStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmForgotPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmForgotPassword.Designer.cs">
+      <DependentUpon>frmForgotPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGameArchive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGameArchive.Designer.cs">
+      <DependentUpon>frmGameArchive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGameRegistration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGameRegistration.Designer.cs">
+      <DependentUpon>frmGameRegistration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmGameManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmGameManagement.Designer.cs">
+      <DependentUpon>frmGameManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmLinkAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLinkAccount.Designer.cs">
+      <DependentUpon>frmLinkAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMatchups.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMatchups.Designer.cs">
+      <DependentUpon>frmMatchups.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMedalists.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMedalists.Designer.cs">
+      <DependentUpon>frmMedalists.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmParticipantsArchive.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmParticipantsArchive.Designer.cs">
+      <DependentUpon>frmParticipantsArchive.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegisterUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegisterUser.Designer.cs">
+      <DependentUpon>frmRegisterUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmPlayerManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmPlayerManagement.Designer.cs">
+      <DependentUpon>frmPlayerManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmRegisterTeam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmRegisterTeam.Designer.cs">
+      <DependentUpon>frmRegisterTeam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmReports.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmReports.Designer.cs">
+      <DependentUpon>frmReports.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmSetMatchups.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmSetMatchups.Designer.cs">
+      <DependentUpon>frmSetMatchups.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmTeamMatcups.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmTeamMatcups.Designer.cs">
+      <DependentUpon>frmTeamMatcups.cs</DependentUpon>
     </Compile>
     <Compile Include="frmUserPanel.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="frmUserPanel.Designer.cs">
       <DependentUpon>frmUserPanel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmUserProfile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmUserProfile.Designer.cs">
+      <DependentUpon>frmUserProfile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmViewParticipantsGames.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmViewParticipantsGames.Designer.cs">
+      <DependentUpon>frmViewParticipantsGames.cs</DependentUpon>
     </Compile>
     <Compile Include="Log_In.cs">
       <SubType>Form</SubType>
@@ -183,14 +310,69 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SqlServerTypes\Loader.cs" />
     <EmbeddedResource Include="frmAdminPanel.resx">
       <DependentUpon>frmAdminPanel.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmParticipants.resx">
-      <DependentUpon>frmParticipants.cs</DependentUpon>
+    <EmbeddedResource Include="frmAwardMedals.resx">
+      <DependentUpon>frmAwardMedals.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGManageArchive.resx">
+      <DependentUpon>frmGManageArchive.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGameStatus.resx">
+      <DependentUpon>frmGameStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmForgotPassword.resx">
+      <DependentUpon>frmForgotPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGameArchive.resx">
+      <DependentUpon>frmGameArchive.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGameRegistration.resx">
+      <DependentUpon>frmGameRegistration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmGameManagement.resx">
+      <DependentUpon>frmGameManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLinkAccount.resx">
+      <DependentUpon>frmLinkAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMatchups.resx">
+      <DependentUpon>frmMatchups.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMedalists.resx">
+      <DependentUpon>frmMedalists.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmParticipantsArchive.resx">
+      <DependentUpon>frmParticipantsArchive.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegisterUser.resx">
+      <DependentUpon>frmRegisterUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmPlayerManagement.resx">
+      <DependentUpon>frmPlayerManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmRegisterTeam.resx">
+      <DependentUpon>frmRegisterTeam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmReports.resx">
+      <DependentUpon>frmReports.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmSetMatchups.resx">
+      <DependentUpon>frmSetMatchups.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmTeamMatcups.resx">
+      <DependentUpon>frmTeamMatcups.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="frmUserPanel.resx">
       <DependentUpon>frmUserPanel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmUserProfile.resx">
+      <DependentUpon>frmUserProfile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmViewParticipantsGames.resx">
+      <DependentUpon>frmViewParticipantsGames.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Log_In.resx">
       <DependentUpon>Log_In.cs</DependentUpon>
@@ -203,6 +385,7 @@
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
     </Compile>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
@@ -220,6 +403,52 @@
   </ItemGroup>
   <ItemGroup>
     <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg minsu.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg minsu2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\minsu bg 3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg 5.jpg" />
+    <None Include="Resources\ujuju.png" />
+    <None Include="Resources\ghthjyuyuuy-removebg-preview.png" />
+    <None Include="Resources\yuyuyuyu.png" />
+    <None Include="Resources\oooooo.png" />
+    <None Include="Resources\oioi9oippp-removebg-preview.png" />
+    <None Include="Resources\add-user.png" />
+    <None Include="Resources\add-user %281%29.png" />
+    <None Include="Resources\user %283%29.png" />
+    <None Include="Resources\ChatGPT Image May 6, 2026, 11_30_44 PM.png" />
+    <None Include="Resources\bgbgbgbg.png" />
+    <None Include="Resources\Gemini_Generated_Image_4kj9ez4kj9ez4kj9.png" />
+    <None Include="Resources\hihihi.png" />
+    <None Include="Resources\bgbgbgbg-removebg-preview.png" />
+    <None Include="Resources\koooko.png" />
+    <None Include="Resources\ChatGPT Image May 7, 2026, 12_27_35 AM.png" />
+    <None Include="Resources\767676-removebg-preview.png" />
+    <None Include="Resources\hyhjrohgfuilesghers.png" />
+    <None Include="Resources\final_bg_crop-removebg-preview.png" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Import Project="..\packages\Microsoft.Data.SqlClient.SNI.6.0.2\build\net462\Microsoft.Data.SqlClient.SNI.targets" Condition="Exists('..\packages\Microsoft.Data.SqlClient.SNI.6.0.2\build\net462\Microsoft.Data.SqlClient.SNI.targets')" />

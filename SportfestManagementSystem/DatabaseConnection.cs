@@ -1,18 +1,20 @@
 ﻿using System;
 using System.Data;
-using System.Data.SqlClient;
+using System.Data.SqlClient;  // <-- Use SqlClient (built into .NET Framework)
 using System.Windows.Forms;
 
 namespace SportfestManagementSystem
 {
     public class DatabaseConnection
     {
-        // LOCALDB CONNECTION STRING - Works offline!
+        // LOCALDB CONNECTION STRING - Direct SQL Server connection
         private string connectionString = @"Server=(localdb)\MSSQLLocalDB;
                                             Database=SportfestDB;
-                                            Integrated Security=True;";
+                                            Integrated Security=True;
+                                            Connect Timeout=30;";
 
         private SqlConnection conn;
+        public string ConnectionString { get; set; }
 
         public DatabaseConnection()
         {
@@ -34,8 +36,10 @@ namespace SportfestManagementSystem
                     "Error: " + ex.Message + "\n\n" +
                     "Please make sure:\n" +
                     "1. SQL Server Express LocalDB is installed\n" +
-                    "2. Run: sqllocaldb start MSSQLLocalDB\n" +
-                    "3. Database 'SportfestDB' is created",
+                    "2. Run in CMD: sqllocaldb start MSSQLLocalDB\n" +
+                    "3. Database 'SportfestDB' is created in SSMS\n" +
+                    "4. Try this connection string instead:\n" +
+                    @"Server=localhost\SQLEXPRESS;Database=SportfestDB;Integrated Security=True;",
                     "Connection Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 throw;
             }
@@ -47,7 +51,7 @@ namespace SportfestManagementSystem
                 conn.Close();
         }
 
-        // For SELECT queries - returns DataTable
+        // Use SqlParameter[] for SqlClient
         public DataTable ExecuteQuery(string query, SqlParameter[] parameters = null)
         {
             DataTable dt = new DataTable();
@@ -73,7 +77,6 @@ namespace SportfestManagementSystem
             return dt;
         }
 
-        // For INSERT, UPDATE, DELETE - returns rows affected
         public int ExecuteNonQuery(string query, SqlParameter[] parameters = null)
         {
             int rowsAffected = 0;
